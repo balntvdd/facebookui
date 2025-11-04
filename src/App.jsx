@@ -6,7 +6,7 @@ function App() {
   const [content, setContent] = useState("");
   const [imageUrl, setImageUrl] = useState("");
 
-  const backendUrl = "http://localhost:8080/api/posts";
+  const backendUrl = "https://facebookapi-1-45mq.onrender.com/api/posts";
 
   // Fetch posts
   useEffect(() => {
